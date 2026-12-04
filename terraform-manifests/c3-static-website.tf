@@ -5,7 +5,7 @@ module "azure_static_website" {
   # source  = "app.terraform.io/hcta-azure-demo1/staticwebsiteprivate/azurerm"
   source  = "ssaikirann/staticwebsitepublic/azurerm"
   version = "2.0.0"
-  
+
   # Resource Group
   location            = "eastus"
   resource_group_name = "myrg1"
